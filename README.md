@@ -1,6 +1,8 @@
-# hos-api
+# his-guardrail-gateway
 
-Read-only SQL endpoint for HOSxP (MariaDB/MySQL), built for an LLM agent loop.
+Read-only SQL gateway for a hospital information system, built for an LLM agent loop. It checks every query and pseudonymizes personal data in the results.
+
+Supports HOSxP (MariaDB/MySQL) only: the blocked tables and sensitive columns are HOSxP names. Review them in `src/guard.js` before pointing it at another HIS.
 
 ```
 npm install

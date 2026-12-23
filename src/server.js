@@ -193,5 +193,5 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(PORT, HOST, () => {
-  console.log(`hos-api listening on http://${HOST}:${PORT}`);
+  console.log(`his-guardrail-gateway listening on http://${HOST}:${PORT}`);
 });
